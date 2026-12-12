@@ -1,4 +1,82 @@
 {
  "about": "RimRunnerVermont 2026-27 finals ledger, written by scripts/update_scores.py. Keyed by MaxPreps contest id. homeMp/awayMp are MaxPreps team ids. state: applied | unlisted (one team not in our list; counts for records only) | pending (final between listed teams with no scheduled game yet; awaiting team-page check) | ignored.",
- "finals": {}
+ "finals": {
+  "13c4e812-ebba-41c8-a9c3-55eb67dd1a8a": {
+   "awayMp": "f1de67b1-fe47-47ff-962c-a0c5ee263a8b",
+   "awayScore": 34,
+   "date": "2026-12-11",
+   "forfeit": false,
+   "gameId": "vt26-0002",
+   "homeMp": "ef683957-50ba-4aa6-9ee0-f8c5292bb453",
+   "homeScore": 101,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
+  "155dda8c-298b-4642-b320-2f43924b96b4": {
+   "awayMp": "811f56d3-8a4c-41ad-a9d4-ac748e73dc1a",
+   "awayScore": 56,
+   "date": "2026-12-11",
+   "forfeit": false,
+   "gameId": "vt26-0001",
+   "homeMp": "4aee5014-a14c-447a-87cb-a46740c99339",
+   "homeScore": 67,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
+  "19ae5a4e-a1fb-4be8-90db-a9af97a8f26b": {
+   "awayMp": "9018aa98-79fa-4c54-91c2-e9ff84a1a7a3",
+   "awayScore": 33,
+   "date": "2026-12-11",
+   "forfeit": false,
+   "gameId": "vt26-0003",
+   "homeMp": "371a809f-40c4-4636-9027-51d49f07773d",
+   "homeScore": 81,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
+  "9fd17b96-dbeb-4ac1-b461-93fc463bcc71": {
+   "awayMp": "b9b667fb-f493-4388-83aa-d4bd4d895b66",
+   "awayScore": 46,
+   "date": "2026-12-11",
+   "forfeit": false,
+   "gameId": "vt26-0005",
+   "homeMp": "5aee9a87-4784-4552-9902-7fecbbf920d0",
+   "homeScore": 42,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "away"
+  },
+  "b9286f44-c04e-4eef-8603-bcaf1f84538d": {
+   "awayMp": "12d7b0bb-f7c6-4e1c-94cb-e63e45cdf0dc",
+   "awayScore": 47,
+   "date": "2026-12-11",
+   "forfeit": false,
+   "homeMp": "7bf7c4e1-d103-4ba6-9f5e-77a1b24c30b4",
+   "homeScore": 27,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "away"
+  },
+  "c1d45c28-f6c2-4ba6-9323-b00d8d78a30e": {
+   "awayMp": "961c7a14-326c-4146-b17d-3e2f87cb38ec",
+   "awayScore": 39,
+   "date": "2026-12-11",
+   "forfeit": false,
+   "gameId": "vt26-0006",
+   "homeMp": "569be9e1-b88f-4403-a892-f9ac48e90146",
+   "homeScore": 57,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  }
+ }
 }

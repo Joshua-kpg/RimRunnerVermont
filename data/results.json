@@ -40,6 +40,19 @@
    "state": "applied",
    "winner": "home"
   },
+  "5f4aaad9-cbc0-430e-97cf-a8cfc35b4397": {
+   "awayMp": "84dacf09-55fc-4ad6-8a41-467b8fad55f0",
+   "awayScore": 39,
+   "date": "2026-12-12",
+   "forfeit": false,
+   "gameId": "vt26-0008",
+   "homeMp": "b92570d5-70fe-43f9-b8f3-04207984f33c",
+   "homeScore": 42,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
   "9fd17b96-dbeb-4ac1-b461-93fc463bcc71": {
    "awayMp": "b9b667fb-f493-4388-83aa-d4bd4d895b66",
    "awayScore": 46,
